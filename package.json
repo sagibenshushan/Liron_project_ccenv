@@ -1,0 +1,28 @@
+{
+  "name": "ccenv",
+  "version": "1.0.0",
+  "description": "Claude Code environment profile manager",
+  "main": "src/cli.js",
+  "bin": {
+    "ccenv": "./src/cli.js"
+  },
+  "type": "module",
+  "scripts": {
+    "test": "node --experimental-vm-modules node_modules/.bin/jest --coverage",
+    "lint": "node --check src/*.js"
+  },
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "commander": "^11.1.0",
+    "js-yaml": "^4.1.0"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "testMatch": ["**/tests/**/*.test.js"],
+    "collectCoverageFrom": ["src/**/*.js"],
+    "transform": {}
+  }
+}

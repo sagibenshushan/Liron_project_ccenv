@@ -1,0 +1,7 @@
+node_modules/
+coverage/
+*.log
+
+# Never commit secrets
+secrets.env
+.env

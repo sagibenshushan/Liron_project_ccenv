@@ -1,0 +1,7 @@
+name: frontend
+description: >
+  Frontend developer profile — React, TypeScript, and Figma integration.
+instructions: CLAUDE.md
+skills:
+  - react-conventions
+  - figma-tokens

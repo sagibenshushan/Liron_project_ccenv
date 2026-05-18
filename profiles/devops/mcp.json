@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "terraform-registry": {
+      "command": "npx",
+      "args": ["-y", "mcp-server-terraform-registry"],
+      "description": "Browse and search the Terraform provider/module registry"
+    },
+    "jenkins": {
+      "command": "npx",
+      "args": ["-y", "mcp-server-jenkins"],
+      "env": {
+        "JENKINS_URL": "https://jenkins.example.com",
+        "JENKINS_USER": "ci-bot",
+        "JENKINS_TOKEN": "{{JENKINS_API_TOKEN}}"
+      },
+      "description": "Trigger builds, read logs, and query job status in Jenkins"
+    }
+  }
+}

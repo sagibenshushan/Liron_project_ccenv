@@ -1,0 +1,7 @@
+name: devops
+description: >
+  DevOps engineer profile — Terraform, Jenkins, and infrastructure tooling.
+instructions: CLAUDE.md
+skills:
+  - terraform-helper
+  - jenkins-pipeline

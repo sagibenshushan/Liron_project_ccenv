@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "figma": {
+      "command": "npx",
+      "args": ["-y", "mcp-server-figma"],
+      "env": {
+        "FIGMA_API_TOKEN": "{{FIGMA_API_TOKEN}}"
+      },
+      "description": "Read Figma files, inspect components, and extract design tokens"
+    },
+    "storybook": {
+      "command": "npx",
+      "args": ["-y", "mcp-server-storybook"],
+      "description": "Browse and search the local Storybook component library"
+    }
+  }
+}
